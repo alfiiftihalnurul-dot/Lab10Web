@@ -622,4 +622,4 @@ Browser mengirim request ke Apache. Jika URL perlu diproses oleh router, `.htacc
 
 ---
 
-**Catatan Pemeriksaan Proyek:** README ini disusun berdasarkan struktur dan file proyek yang dikumpulkan. Pada ZIP yang diperiksa, route artikel belum terdaftar dalam whitelist `index.php`, file CSS belum disertakan, dan form CRUD barang masih menggunakan HTML langsung. Ketiga hal tersebut perlu disesuaikan apabila diwajibkan dalam penilaian integrasi utama.
+
